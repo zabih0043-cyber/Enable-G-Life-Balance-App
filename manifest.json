@@ -1,0 +1,9 @@
+{
+  "name": "Life Balance App",
+  "short_name": "Life Balance",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#edf8e8",
+  "theme_color": "#68BE45",
+  "description": "Life Balance Assessment Tool"
+}
